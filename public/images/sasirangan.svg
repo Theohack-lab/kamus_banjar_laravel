@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360">
+  <defs>
+    <pattern id="p" width="360" height="120" patternUnits="userSpaceOnUse">
+      <path d="M-40 60 Q 20 0 80 60 T 200 60 T 320 60 T 440 60" fill="none" stroke="#eef2fa" stroke-width="9" stroke-linecap="round" stroke-dasharray="1 15"/>
+      <path d="M-40 78 Q 20 18 80 78 T 200 78 T 320 78 T 440 78" fill="none" stroke="#dbe4f4" stroke-width="7" stroke-linecap="round" stroke-dasharray="1 13" opacity=".9"/>
+      <path d="M-40 42 Q 20 -18 80 42 T 200 42 T 320 42 T 440 42" fill="none" stroke="#dbe4f4" stroke-width="7" stroke-linecap="round" stroke-dasharray="1 13" opacity=".9"/>
+    </pattern>
+  </defs>
+  <rect width="360" height="360" fill="#7488b9"/>
+  <rect width="360" height="360" fill="url(#p)"/>
+</svg>
