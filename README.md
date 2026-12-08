@@ -1,6 +1,6 @@
 # Bahasa Ulun
 
-Aplikasi web berbasis Laravel untuk tugas kuliah **[nama mata kuliah]**.
+Aplikasi web berbasis Laravel untuk tugas kuliah **Pemweb**.
 
 
 ## Kebutuhan Sistem
